@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!--EECS 1012-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title> Guess the Word </title>
+  <link rel="stylesheet" type="text/css" href="style.css" title="style" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="client_side.js"></script>
+</head>
+<body onload="resetGame()">
+  <div id = "main">
+    <h1>Word<br>
+      Guess a letter in the word below!</h1>
+    <p id="guessarea"></p>
+    <form name="hangman">
+      <input id="guess" name="guess" type="text" size="5" maxlength="1">
+      <input name="ratebutton" type="button" value="Guess" onClick="makeGuess()">
+      <p id="mistakes"></p>
+      <br>
+      <br>
+      <input name="refresh" type="button" value="New Game" onClick="location.reload()">
+    </form>
+  </div>
+</body>
+</html>
